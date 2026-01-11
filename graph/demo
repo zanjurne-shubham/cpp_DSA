@@ -1,0 +1,30 @@
+class Solution {
+
+    public int lengthOfLongestSubstring(String s) {
+
+        if (s.length == 0) {
+            return 0;
+        }
+
+        int size = 1;
+
+        for (int i = 0; i < s.length; i++) {
+            for (int j = i + 1; j < s.length; j++) {
+                string sum = s.substr(i, j);
+                set<char>st;
+                bool dem=true;
+
+              for(int i=0;i<s.length;i++){
+                if(st.find(s[i]!=st.end())){
+                    dem=
+                  break;
+                }
+            }
+             
+
+        }
+        }
+        }
+       return size;
+    }
+}
